@@ -1,0 +1,7 @@
+#!/bin/bash
+
+#Addition and subtraction of two numbers
+
+x=a+b
+
+y=a-b
